@@ -9,9 +9,7 @@
 
 [English](#english) · [中文](#中文)
 
-## Screenshots
 
-> Place a screenshot of the three-column UI at `assets/demo-ui.png` and it will render here.
 
 ![Three-column UI](assets/demo-ui.png)
 
@@ -205,7 +203,7 @@ python -m backend.eval.run_eval all
 python -m backend.eval.run_eval report
 ```
 
-评测结果会渲染到 `docs/eval_report.md` (按需生成, 不入库)。
+评测结果会渲染到 `docs/eval_report.md` 。
 
 ### 项目结构
 
