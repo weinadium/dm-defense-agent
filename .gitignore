@@ -1,0 +1,55 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Node / Next.js =====
+node_modules/
+.next/
+out/
+*.log
+*.tsbuildinfo
+.pnpm-store/
+.turbo/
+
+# ===== Environment / Secrets =====
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# ===== Data (large or sensitive) =====
+data/chroma_store/
+data/raw/
+data/.cache/
+
+# ===== Langfuse local docker volumes (if cloned into repo) =====
+langfuse-local/
+
+# ===== OS / Editor =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ===== Build artifacts =====
+*.tar.gz
+*.zip

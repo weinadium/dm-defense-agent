@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "DM Defense Agent: multi-agent direct-message triage demo"
+abstract: >-
+  A LangGraph supervisor-specialist demo that triages incoming direct
+  messages into alert (scam-script match), managed (persona-safe auto
+  reply), and human queues. Uses stranger-social defense as an
+  isomorphic mirror of commercial DM workflows. Ships with a dual-layer
+  RAG knowledge base (scenario cards + tactic fingerprints), an MCP tool
+  surface, and an evaluation harness with three ablation matrices.
+authors:
+  - alias: weinadium
+type: software
+version: "0.1.0"
+date-released: "2026-05-04"
+license: MIT
+# TODO: replace with the real GitHub URL after pushing.
+repository-code: "https://github.com/weinadium/dm-defense-agent"
+keywords:
+  - multi-agent
+  - langgraph
+  - rag
+  - intent-classification
+  - anti-fraud
+  - fastapi
+  - nextjs

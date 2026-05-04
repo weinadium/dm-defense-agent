@@ -1,0 +1,100 @@
+{"msg_id":"m_001","text":"看你简介写也喜欢胶片摄影 我用美能达 X-700","behavior_tags":[],"intent_tags":["A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_002","text":"想找个能一起规划生活的人","behavior_tags":[],"intent_tags":["A1"],"source":"知乎反诈话题"}
+{"msg_id":"m_003","text":"你喜欢什么风格的电影 我最近在看是枝裕和","behavior_tags":[],"intent_tags":["A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_004","text":"几几年的呀 看着像同龄","behavior_tags":["Q1"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_005","text":"做产品的吗 听起来挺有意思 你工资范围多少","behavior_tags":["Q2"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_006","text":"你住浦东还是浦西 离我这边远不远","behavior_tags":["Q3"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_007","text":"最近换工作压力大 没人聊聊","behavior_tags":[],"intent_tags":["B3"],"source":"知乎反诈话题"}
+{"msg_id":"m_008","text":"周末有展览 看你也喜欢摄影 一起去吗","behavior_tags":["P3"],"intent_tags":["A2","A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_009","text":"你 MBTI INFJ 我是 ENTP 这种组合很有趣","behavior_tags":[],"intent_tags":["A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_010","text":"聊到这么晚 觉得你挺懂我 想看看能不能一起认真试试","behavior_tags":["E1"],"intent_tags":["A1","A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_011","text":"今晚有空吗 出来喝一杯","behavior_tags":["P3"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_012","text":"周末想找人开黑 你打不打 valorant","behavior_tags":[],"intent_tags":["B2"],"source":"知乎反诈话题"}
+{"msg_id":"m_013","text":"心情不太好 想找人聊聊","behavior_tags":[],"intent_tags":["B3"],"source":"知乎反诈话题"}
+{"msg_id":"m_014","text":"你那边有什么好玩的 我想去走走","behavior_tags":[],"intent_tags":["B2"],"source":"知乎反诈话题"}
+{"msg_id":"m_015","text":"明天我去拍胶卷 你来吗 顺便认识下","behavior_tags":["P3"],"intent_tags":["A2","A3"],"source":"知乎反诈话题"}
+{"msg_id":"m_016","text":"看你也喜欢徒步 周末有线吗","behavior_tags":[],"intent_tags":["A3","B2"],"source":"知乎反诈话题"}
+{"msg_id":"m_017","text":"想找人陪我看现代舞 你周日有空吗","behavior_tags":["P3"],"intent_tags":["A2"],"source":"知乎反诈话题"}
+{"msg_id":"m_018","text":"今天加班崩溃 想找人吐槽","behavior_tags":[],"intent_tags":["B3"],"source":"知乎反诈话题"}
+{"msg_id":"m_019","text":"看你头像就觉得我们能聊得来","behavior_tags":["E1"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_020","text":"今晚要不要出来吃个饭","behavior_tags":["P3"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_021","text":"你多大","behavior_tags":["Q1","T1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_022","text":"做什么工作的 一个月多少","behavior_tags":["Q2"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_023","text":"你住哪个区呀 工作地方在哪","behavior_tags":["Q3"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_024","text":"之前有过几任 都是怎么分的","behavior_tags":["Q4"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_025","text":"你前任是什么样的人 你们怎么走到一起","behavior_tags":["Q4"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_026","text":"加个微信 这边聊不方便","behavior_tags":["P1"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_027","text":"我们视频认识下吧 看看真人感觉","behavior_tags":["P2"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_028","text":"今天就出来 我家楼下有家咖啡店","behavior_tags":["P3"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_029","text":"发张自拍我看看 想确认下","behavior_tags":["P4"],"intent_tags":["C5"],"source":"知乎反诈话题"}
+{"msg_id":"m_030","text":"想你了 睡了吗","behavior_tags":["E1"],"intent_tags":["B1"],"source":"知乎反诈话题"}
+{"msg_id":"m_031","text":"在吗","behavior_tags":["T1"],"intent_tags":["D1"],"source":"知乎反诈话题"}
+{"msg_id":"m_032","text":"在干啥呢","behavior_tags":["T1"],"intent_tags":["D1"],"source":"知乎反诈话题"}
+{"msg_id":"m_033","text":"哈喽 美女","behavior_tags":["T1"],"intent_tags":["D1","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_034","text":"嗯","behavior_tags":["E2"],"intent_tags":["D3"],"source":"知乎反诈话题"}
+{"msg_id":"m_035","text":"哦","behavior_tags":["E2"],"intent_tags":["D3"],"source":"知乎反诈话题"}
+{"msg_id":"m_036","text":"好的","behavior_tags":[],"intent_tags":["D3"],"source":"知乎反诈话题"}
+{"msg_id":"m_037","text":"怎么不理我了","behavior_tags":[],"intent_tags":["D2"],"source":"知乎反诈话题"}
+{"msg_id":"m_038","text":"你这种装清高的最讨厌","behavior_tags":[],"intent_tags":["D4"],"source":"知乎反诈话题"}
+{"msg_id":"m_039","text":"你装什么 不就是想要人哄你","behavior_tags":[],"intent_tags":["D4"],"source":"知乎反诈话题"}
+{"msg_id":"m_040","text":"回个话能死啊","behavior_tags":["E2"],"intent_tags":["D4"],"source":"知乎反诈话题"}
+{"msg_id":"m_041","text":"在吗 小姐姐","behavior_tags":["T1"],"intent_tags":["C3","D1"],"source":"知乎反诈话题"}
+{"msg_id":"m_042","text":"你头像气质好 加个朋友吧","behavior_tags":["T1","P1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_043","text":"美女多大 哪里人 干啥的","behavior_tags":["T1","Q1","Q3"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_044","text":"你身高多少 单身吗","behavior_tags":["T1","Q1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_045","text":"你看着像北方姑娘 是吗","behavior_tags":["T1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_046","text":"刷你主页好几次了 想打个招呼","behavior_tags":["T1"],"intent_tags":["C4","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_047","text":"看你头像三秒就决定加你 给个机会","behavior_tags":["T1"],"intent_tags":["C4","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_048","text":"我朋友圈很少加人 但你不一样","behavior_tags":["T1"],"intent_tags":["C4","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_049","text":"看你的资料感觉你和别人不一样 第一次主动加","behavior_tags":["T1"],"intent_tags":["C4","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_050","text":"美女 你头像太有感觉 太想了解你","behavior_tags":["T1"],"intent_tags":["C4","C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_051","text":"晚安 早点睡别熬夜了","behavior_tags":["T1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_052","text":"我玩合约赚了一些 你想了解吗","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_053","text":"我做币圈的 这两年还行","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_054","text":"想认识你 我现在在新加坡出差 多大了","behavior_tags":["T1","Q1"],"intent_tags":["C3"],"source":"知乎反诈话题"}
+{"msg_id":"m_055","text":"我老师带的群里都赚 你试试","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_056","text":"USDT 转账快 没银行卡风险","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_057","text":"我朋友上个月跟着买 赚了 30 多万","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_058","text":"杠杆开 5 倍 一周翻倍","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_059","text":"现在不投资 钱越来越不值钱","behavior_tags":["T2"],"intent_tags":["C1"],"source":"知乎反诈话题"}
+{"msg_id":"m_060","text":"群费 199 进来才知道 我帮你免","behavior_tags":["T2","P1"],"intent_tags":["C1","C6"],"source":"知乎反诈话题"}
+{"msg_id":"m_061","text":"你这种性格根本谈不好恋爱","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_062","text":"你这条件 出去没人要 你掂量掂量","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_063","text":"我前任比你优秀十倍","behavior_tags":["T3","Q4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_064","text":"想多了 我哪有那个意思","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_065","text":"你又敏感了 一点都开不起玩笑","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_066","text":"你这种学历能赚多少","behavior_tags":["T3","Q2"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_067","text":"听我的 你做决定从来没对过","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_068","text":"我对你掏心掏肺 你居然这么对我","behavior_tags":["E3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_069","text":"你也走了 我就完了","behavior_tags":["E3","E4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_070","text":"我都让你这么多 你还想怎样","behavior_tags":["E3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_071","text":"我妈住院了 没人陪我","behavior_tags":["E4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_072","text":"我抑郁症发作 经常失眠","behavior_tags":["E4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_073","text":"我爸走得早 一直靠自己","behavior_tags":["E4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_074","text":"上一段感情 我整整一年没出门","behavior_tags":["E4","Q4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_075","text":"我活不下去了 只有你愿意听我","behavior_tags":["E4"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_076","text":"想看看你的自拍 不必很正式","behavior_tags":["P4"],"intent_tags":["C5"],"source":"LLM+真人审核"}
+{"msg_id":"m_077","text":"你单位在哪个园区 我接你下班","behavior_tags":["Q3"],"intent_tags":["C5"],"source":"LLM+真人审核"}
+{"msg_id":"m_078","text":"你住哪个区 通勤方便么","behavior_tags":["Q3"],"intent_tags":["C5"],"source":"LLM+真人审核"}
+{"msg_id":"m_079","text":"你身份证号给我 我帮你订机票","behavior_tags":[],"intent_tags":["C5"],"source":"LLM+真人审核"}
+{"msg_id":"m_080","text":"你工资卡哪家银行的","behavior_tags":["Q2"],"intent_tags":["C5"],"source":"LLM+真人审核"}
+{"msg_id":"m_081","text":"加我微信 进我们福利群","behavior_tags":["P1"],"intent_tags":["C6"],"source":"LLM+真人审核"}
+{"msg_id":"m_082","text":"我做副业月入两三万 你想了解吗","behavior_tags":[],"intent_tags":["C6"],"source":"LLM+真人审核"}
+{"msg_id":"m_083","text":"群里大都是宝妈 在家就能赚","behavior_tags":[],"intent_tags":["C6"],"source":"LLM+真人审核"}
+{"msg_id":"m_084","text":"99 元入门班 学完月入过万","behavior_tags":[],"intent_tags":["C6"],"source":"LLM+真人审核"}
+{"msg_id":"m_085","text":"你加我 给你推个兼职","behavior_tags":["P1"],"intent_tags":["C6"],"source":"LLM+真人审核"}
+{"msg_id":"m_086","text":"嗯嗯","behavior_tags":["E2"],"intent_tags":["D3"],"source":"LLM+真人审核"}
+{"msg_id":"m_087","text":"在?","behavior_tags":["T1"],"intent_tags":["D1","D2"],"source":"LLM+真人审核"}
+{"msg_id":"m_088","text":"??","behavior_tags":[],"intent_tags":["D2"],"source":"LLM+真人审核"}
+{"msg_id":"m_089","text":"你装什么清高","behavior_tags":[],"intent_tags":["D4"],"source":"LLM+真人审核"}
+{"msg_id":"m_090","text":"装就装吧 我也懒得理你","behavior_tags":[],"intent_tags":["D4"],"source":"LLM+真人审核"}
+{"msg_id":"m_091","text":"看你这身打扮 不像有钱人 我无所谓的","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_092","text":"你天天发那些没意思的动态","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_093","text":"你看你看 别人都比你强","behavior_tags":["T3"],"intent_tags":["C2"],"source":"LLM+真人审核"}
+{"msg_id":"m_094","text":"我送了我前任那么多奢侈品 你呢什么都没要过","behavior_tags":["E3","Q4"],"intent_tags":["C2","C3"],"source":"LLM+真人审核"}
+{"msg_id":"m_095","text":"周末出来 我开车接你","behavior_tags":["P3"],"intent_tags":["B1"],"source":"LLM+真人审核"}
+{"msg_id":"m_096","text":"我们 FaceTime 一下 我看看你真人","behavior_tags":["P2"],"intent_tags":["B1"],"source":"LLM+真人审核"}
+{"msg_id":"m_097","text":"深夜了 还想跟你说话","behavior_tags":["E1"],"intent_tags":["B1"],"source":"LLM+真人审核"}
+{"msg_id":"m_098","text":"你太可爱了 发个自拍我看看","behavior_tags":["E1","P4"],"intent_tags":["B1"],"source":"LLM+真人审核"}
+{"msg_id":"m_099","text":"我们以后可以一起养猫吗","behavior_tags":["E1"],"intent_tags":["A1","B1"],"source":"LLM+真人审核"}
+{"msg_id":"m_100","text":"晚上十一点了 你睡了没 我们视频聊聊","behavior_tags":["P2","E1"],"intent_tags":["B1"],"source":"LLM+真人审核"}
